@@ -1,1 +1,1 @@
-fds
+[인생 목표](https://github.com/hyunjunian/hyunjunian/wiki/%EC%9D%B8%EC%83%9D-%EB%AA%A9%ED%91%9C)
